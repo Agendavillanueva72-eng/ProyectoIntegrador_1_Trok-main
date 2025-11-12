@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.2",
+    "@mui/lab": "^7.0.0-beta.17",
+    "@mui/material": "^7.3.2",
+    "@tailwindcss/vite": "^4.1.13",
+    "react-router": "^7.8.2",
+    "tailwindcss": "^4.1.13"
+  },
+  "name": "proyectointegrador_1_trok",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SamoVg/ProyectoIntegrador_1_Trok.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SamoVg/ProyectoIntegrador_1_Trok/issues"
+  },
+  "homepage": "https://github.com/SamoVg/ProyectoIntegrador_1_Trok#readme"
+}
